@@ -11,7 +11,7 @@ class DocsevaGUI:
 
         # --- Data Setup ---
         self.responses = {
-            "hello": ["Hi!! there", "Hello, how can I help you?", "Heyyy....."],
+            "hello": ["Hi!! there What's up!!", "Hello, how can I help you?", "Heyyy....."],
             "hi": ["Hi!! there", "Hello, how can I help you?", "Heyyy....."],
             "how are you": ["I'm fine, thank you. Which document are you lookin for?", "I am fine, how are you?Which document are you lookin for?", "I am perfectly fine.Which document are you lookin for?"],
         }
